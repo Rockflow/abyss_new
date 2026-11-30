@@ -1,5 +1,5 @@
 {
-    "version": "0.0.113",
+    "version": "0.0.114",
     "description": "一款速度极快的 Python 类型检查器和语言服务器，用 Rust 编写 | An extremely fast Python type checker and language server, written in Rust",
     "homepage": "https://docs.astral.sh/ty",
     "license": {
@@ -7,12 +7,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/astral-sh/ty/releases/download/0.0.113/ty-x86_64-pc-windows-msvc.zip",
-            "hash": "4e7fed20d666339550b37c679d364ae04836702378d5d4ae0900f26cd05948b7"
+            "url": "https://github.com/astral-sh/ty/releases/download/0.0.114/ty-x86_64-pc-windows-msvc.zip",
+            "hash": "9bfe6c0a34c1462bd8f3ab51bdad6ba2c56ca0fec5c44a6cea188e7286906c53"
         },
         "arm64": {
-            "url": "https://github.com/astral-sh/ty/releases/download/0.0.113/ty-aarch64-pc-windows-msvc.zip",
-            "hash": "893be4889161ba9bd0ea1df956a7a29ad48422d9cfedf1a07192272e2cc33d02"
+            "url": "https://github.com/astral-sh/ty/releases/download/0.0.114/ty-aarch64-pc-windows-msvc.zip",
+            "hash": "472cb7a555bc814175b6a71629362abeced392f3d2000f52ae394d6ef4cbb2f1"
         }
     },
     "extract_to": "app",
