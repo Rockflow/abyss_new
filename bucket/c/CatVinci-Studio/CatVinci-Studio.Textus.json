@@ -1,5 +1,5 @@
 {
-    "version": "1.4.8",
+    "version": "1.4.9",
     "description": "下一代 Markdown 编辑器 | The next-generation Markdown editor",
     "homepage": "https://textus.catvinci.com",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/CatVinci-Studio/Textus/releases/download/v1.4.8/Textus_1.4.8_x64-setup.exe",
-            "hash": "3e3305bfdf17fbbfa9825d821418780c933197aa730943aa532319227058c98a"
+            "url": "https://github.com/CatVinci-Studio/Textus/releases/download/v1.4.9/Textus_1.4.9_x64-setup.exe",
+            "hash": "f44121eefd8c83c7012b4f4dd121f051bb316e7eb7a279b4b73cc189e007bc54"
         }
     },
     "shortcuts": [
