@@ -1,5 +1,5 @@
 {
-    "version": "0.19.1",
+    "version": "0.20.0",
     "description": "轻量级代码编辑器 | A lightweight code editor",
     "homepage": "https://athas.dev",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/athasdev/athas/releases/download/v0.19.1/Athas_0.19.1_x64-setup.exe",
-            "hash": "b9f2858e396345a4f1032d9dd047a375297e816bcef7c7e28b1bef6893b931a6"
+            "url": "https://github.com/athasdev/athas/releases/download/v0.20.0/Athas_0.20.0_x64-setup.exe",
+            "hash": "b27b4ee028602650e828d16ce116fbfe0e5d4faba2ed48ace577d1b3c0d0bb1d"
         }
     },
     "shortcuts": [
