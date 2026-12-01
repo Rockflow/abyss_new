@@ -1,5 +1,5 @@
 {
-    "version": "46.45.0",
+    "version": "46.46.4",
     "description": "灵活而强大的动态语言 | A flexible and powerful dynamic language",
     "homepage": "https://www.aardio.com",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://www.aardio.com/download/ide/aardio46.45.0.7z",
-            "hash": "b7920a7b6b9e7ceffb3642b0c6da7b99b0d3c0e98309292f6637115c9887b58e"
+            "url": "https://www.aardio.com/download/ide/aardio46.46.4.7z",
+            "hash": "d44e97606c9e60f1c2ae811e88a34f8918920690b770ff3b74fb2fbd177ae0f4"
         }
     },
     "extract_to": "app",
