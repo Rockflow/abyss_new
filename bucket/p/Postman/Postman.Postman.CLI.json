@@ -1,5 +1,5 @@
 {
-    "version": "1.95.0",
+    "version": "1.96.0",
     "description": "Postman 的一款安全的命令行配套工具 | A secure command-line companion for Postman",
     "homepage": "https://learning.postman.com/docs/postman-cli/postman-cli-overview",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://dl-cli.pstmn.io/download/version/1.95.0/win64#/dl.zip",
-            "hash": "783e47a8789df32a5f572c0d21cd065258adc87290785334750b0045b2659dc0"
+            "url": "https://dl-cli.pstmn.io/download/version/1.96.0/win64#/dl.zip",
+            "hash": "0741ba383c42ea21115e221193ab67bf0448c1d2723b79c8740addcfdfc227e9"
         }
     },
     "extract_to": "app",
