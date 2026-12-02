@@ -1,5 +1,5 @@
 {
-    "version": "0.10.0",
+    "version": "0.11.1",
     "description": "终端输出工作区 - 捕获、浏览、检索、选取并导出终端输出 | A terminal output workspace — capture, browse, search, select, and export terminal output",
     "homepage": "https://github.com/Ariestar/sivtr",
     "license": {
@@ -7,9 +7,9 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Ariestar/sivtr/releases/download/v0.10.0/sivtr-v0.10.0-windows-x64.zip",
-            "hash": "9f2bd3ba3b7461faff229349dafecb63040031cf69eaf88515ee3fb517f52328",
-            "extract_dir": "sivtr-v0.10.0-windows-x64"
+            "url": "https://github.com/Ariestar/sivtr/releases/download/v0.11.1/sivtr-v0.11.1-windows-x64.zip",
+            "hash": "82f8f5e9031c253844a32a6b51e8f0986c11518fbfc59a5f1c7baec88132dd41",
+            "extract_dir": "sivtr-v0.11.1-windows-x64"
         }
     },
     "extract_to": "app",
