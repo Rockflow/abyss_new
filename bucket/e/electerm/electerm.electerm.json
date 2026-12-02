@@ -1,5 +1,5 @@
 {
-    "version": "5.20.0",
+    "version": "6.0.6",
     "description": "开源终端/ssh/telnet/serialport/RDP/VNC/sftp/ftp 客户端 | Open-sourced terminal/ssh/telnet/serialport/RDP/VNC/sftp/ftp client",
     "homepage": "https://github.com/electerm/electerm",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/electerm/electerm/releases/download/v5.20.0/electerm-5.20.0-win-x64-installer.exe",
-            "hash": "7a7910072fc593be48252afa45b3520980a8cd7325abfb56c5a4e3f62e076a8f"
+            "url": "https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-win-x64-installer.exe",
+            "hash": "ed3644e61d9f1e3378f4179e9c99c1a5482df7b611fd38f43b7d91af66349f54"
         }
     },
     "bin": "app\\electerm.exe",
