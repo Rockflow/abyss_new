@@ -1,5 +1,5 @@
 {
-    "version": "2.36.1",
+    "version": "2.37.2",
     "description": "支持点击穿透模式的轻量级开源屏幕标注工具 | Lightweight open-source screen annotation tool with click-through mode",
     "homepage": "https://ifer47.github.io/markeron",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ifer47/markeron/releases/download/v2.36.1/MarkerOn_2.36.1_x64-setup.exe",
-            "hash": "b654c4ed6a0094ac5078c6b025d941d27efc3359cc4bb1f474ef0df88d02821b"
+            "url": "https://github.com/ifer47/markeron/releases/download/v2.37.2/MarkerOn_2.37.2_x64-setup.exe",
+            "hash": "92ccc4f26532afdffe5f8d5e06e898d93c782d1ad764af94fba9d4c2205385f3"
         }
     },
     "shortcuts": [
