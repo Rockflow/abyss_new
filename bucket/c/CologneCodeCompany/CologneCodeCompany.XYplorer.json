@@ -1,5 +1,5 @@
 {
-    "version": "28.50.0400",
+    "version": "28.50.0500",
     "description": "一个 Windows 上的第三方文件管理器 | A file manager for Windows",
     "homepage": "https://www.xyplorer.com/index.php",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://www.xyplorer.com/download/xyplorer64_28.50.0400.zip",
-            "hash": "fb3f31cd7bf6ff836c17ed93af6358703d948f71e20b21e504f5903252498fb9"
+            "url": "https://www.xyplorer.com/download/xyplorer64_28.50.0500.zip",
+            "hash": "05cf7b819c5cf778b2c1e6b02d6692bca7af8766fc9e6e110b1f65c63ef630a7"
         }
     },
     "extract_to": "app",
