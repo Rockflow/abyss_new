@@ -1,5 +1,5 @@
 {
-    "version": "3.3.4",
+    "version": "3.3.6",
     "description": "一款定制化 Discord 应用，Vesktop 的分支版本，旨在为你提供更出色的性能表现 | A custom Discord App, Vesktop fork, aiming to give you better performance",
     "homepage": "https://github.com/Equicord/Equibop",
     "license": {
@@ -7,12 +7,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Equicord/Equibop/releases/download/v3.3.4/Equibop-Setup-3.3.4.exe",
-            "hash": "ab258ac882fda2661880b484e6c00317627362a45f1603a472dc576ed4d9a30f"
+            "url": "https://github.com/Equicord/Equibop/releases/download/v3.3.6/Equibop-Setup-3.3.6.exe",
+            "hash": "d8263423629af541bc3c969640ec62addbe232e676257cc7d625729273defff5"
         },
         "arm64": {
-            "url": "https://github.com/Equicord/Equibop/releases/download/v3.3.4/Equibop-Setup-3.3.4.exe",
-            "hash": "ab258ac882fda2661880b484e6c00317627362a45f1603a472dc576ed4d9a30f"
+            "url": "https://github.com/Equicord/Equibop/releases/download/v3.3.6/Equibop-Setup-3.3.6.exe",
+            "hash": "d8263423629af541bc3c969640ec62addbe232e676257cc7d625729273defff5"
         }
     },
     "shortcuts": [
