@@ -1,5 +1,5 @@
 {
-    "version": "3.0.4",
+    "version": "3.0.5",
     "description": "由 vue-cli-electron-builder 构建的简洁美观的图片上传工具 | A simple & beautiful tool for pictures uploading built by vue-cli-electron-builder",
     "homepage": "https://molunerfinn.com/PicGo",
     "license": {
@@ -7,12 +7,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Molunerfinn/PicGo/releases/download/v3.0.4/PicGo-3.0.4-x64.exe",
-            "hash": "d0076547725897574b575bed809d43f3f87b6cc3278a2984d03af308e249762d"
+            "url": "https://github.com/Molunerfinn/PicGo/releases/download/v3.0.5/PicGo-3.0.5-x64.exe",
+            "hash": "2c9d014a901518123dfcbb6bcd3d0a34c3dc235158144ebf029395fac81d1653"
         },
         "arm64": {
-            "url": "https://github.com/Molunerfinn/PicGo/releases/download/v3.0.4/PicGo-3.0.4-arm64.exe",
-            "hash": "e3855b00a3a813bf9fd7c24031913e9247cfa3ea4b9b6c122a9efb3a7fc6ec6c"
+            "url": "https://github.com/Molunerfinn/PicGo/releases/download/v3.0.5/PicGo-3.0.5-arm64.exe",
+            "hash": "29e9bf66667f51a5175760b1366b8acf288cea1d4e52c2ee6227a61f9787c5b0"
         }
     },
     "shortcuts": [
