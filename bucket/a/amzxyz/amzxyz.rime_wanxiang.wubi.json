@@ -1,5 +1,5 @@
 {
-    "version": "18.2.1",
+    "version": "18.2.2",
     "description": "Rime 小狼毫配置: 万象拼音输入方案 (五笔前2) | Rime Weasel Configuration: Wanxiang-Pinyin (wubi)",
     "homepage": "https://amzxyz.github.io/rime-wanxiang",
     "license": {
@@ -11,8 +11,8 @@
         "rime": "abyss/Rime.Weasel",
         "model": "abyss/amzxyz.rime_wanxiang.model"
     },
-    "url": "https://github.com/amzxyz/rime_wanxiang/releases/download/v18.2.1/rime-wanxiang-wubi-fuzhu.zip",
-    "hash": "6bcb3163f64ac047a4a23fda17afdb41a5e841030b4d635e23ee1480a1689294",
+    "url": "https://github.com/amzxyz/rime_wanxiang/releases/download/v18.2.2/rime-wanxiang-wubi-fuzhu.zip",
+    "hash": "62e9cd11ff22905eb40a932cab0e3613040e01255bb89cd674633c8406e07c45",
     "conflicts": [
         "amzxyz.rime_wanxiang",
         "amzxyz.rime_wanxiang.base",
