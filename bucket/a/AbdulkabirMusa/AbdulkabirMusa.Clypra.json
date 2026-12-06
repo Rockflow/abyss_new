@@ -1,5 +1,5 @@
 {
-    "version": "1.8.3",
+    "version": "1.8.4",
     "description": "一款现代化的开源视频编辑器，配备专业的时间轴界面 | A modern, open-source video editor featuring a professional timeline interface",
     "homepage": "https://clypra.abdulkabirmusa.com",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/AIEraDev/Clypra/releases/download/v1.8.3/Clypra_1.8.3_x64-setup.exe",
-            "hash": "3a1f7186fcba4549c87549de57e048c574be72be2f6fdddb86c14803757fa7e3"
+            "url": "https://github.com/AIEraDev/Clypra/releases/download/v1.8.4/Clypra_1.8.4_x64-setup.exe",
+            "hash": "2f463d93a49cb5b46816955e9bad94e2d04fd023131607be870f3a56d5f9c970"
         }
     },
     "shortcuts": [
