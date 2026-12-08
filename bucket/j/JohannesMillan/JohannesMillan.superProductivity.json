@@ -1,5 +1,5 @@
 {
-    "version": "20.2.0",
+    "version": "20.3.2",
     "description": "一个高级待办事项列表应用，具备时间限制和时间跟踪功能，支持从日历、Jira、GitHub 等平台导入任务 | An advanced todo list app with timeboxing & time tracking capabilities that supports importing tasks from your calendar, Jira, GitHub and others",
     "homepage": "https://super-productivity.com",
     "license": {
@@ -7,12 +7,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/johannesjo/super-productivity/releases/download/v20.2.0/Super-Productivity-Setup-x64.exe",
-            "hash": "bc6e4dda0aa10be93ad7014f49beb5673a29a2b42ad25e2341ec6c08e6c2b123"
+            "url": "https://github.com/johannesjo/super-productivity/releases/download/v20.3.2/Super-Productivity-Setup-x64.exe",
+            "hash": "e79cef55e563a16479b5c38b92e5e61d1a354b083ef5d4d8407567cdb63d0fc9"
         },
         "arm64": {
-            "url": "https://github.com/johannesjo/super-productivity/releases/download/v20.2.0/Super-Productivity-Setup-arm64.exe",
-            "hash": "bc6e4dda0aa10be93ad7014f49beb5673a29a2b42ad25e2341ec6c08e6c2b123"
+            "url": "https://github.com/johannesjo/super-productivity/releases/download/v20.3.2/Super-Productivity-Setup-arm64.exe",
+            "hash": "e79cef55e563a16479b5c38b92e5e61d1a354b083ef5d4d8407567cdb63d0fc9"
         }
     },
     "shortcuts": [
