@@ -1,5 +1,5 @@
 {
-    "version": "0.50.0",
+    "version": "0.51.0",
     "description": "一个 SVG 渲染库 | An SVG rendering library",
     "homepage": "https://github.com/linebender/resvg",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/linebender/resvg/releases/download/v0.50.0/resvg-win-x86_64.zip",
-            "hash": "e4817e40ac63d3eb5c9e5762526cf6cc91f0cc108de38cd09dd60be765184efd"
+            "url": "https://github.com/linebender/resvg/releases/download/v0.51.0/resvg-win-x86_64.zip",
+            "hash": "a8cf69ee6452141d1014db2474de27bdcbcc7c2c3f0985c30006282bce580762"
         }
     },
     "extract_to": "app",
