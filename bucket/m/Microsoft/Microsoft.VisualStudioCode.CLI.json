@@ -1,5 +1,5 @@
 {
-    "version": "1.149.0",
+    "version": "1.150.0",
     "description": "vscode - 一个轻量级、功能强大，插件生态丰富的文件编辑器 | vscode - A lightweight but powerful source code editor",
     "homepage": "https://code.visualstudio.com",
     "license": {
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://update.code.visualstudio.com/1.149.0/cli-win32-x64/stable#/dl.7z",
-            "hash": "18da48bb6bfb57bccada04524b34b9d8bbffe9528be2850ee19f6a506541a2d9"
+            "url": "https://update.code.visualstudio.com/1.150.0/cli-win32-x64/stable#/dl.7z",
+            "hash": "36b30dec5cc2d592040d6d303a38edfc48ad95137ffc6cfd2e5e0bc56a654aa9"
         },
         "arm64": {
-            "url": "https://update.code.visualstudio.com/1.149.0/cli-win32-arm64/stable#/dl.7z",
-            "hash": "8bfab037899807faf99a047d1a7aa3040778422933c61876062eb21dbc19acff"
+            "url": "https://update.code.visualstudio.com/1.150.0/cli-win32-arm64/stable#/dl.7z",
+            "hash": "d44f87dd5b24ebc04a4f3f607885714377a91f47fe7b12f2b7e0d64b5fcc026f"
         }
     },
     "extract_to": "app",
