@@ -1,5 +1,5 @@
 {
-    "version": "4.29.1",
+    "version": "4.30",
     "description": "一个可一次性批量重命名多个文件和文件夹的程序 | A program for bulk renaming multiple files and folders at once",
     "homepage": "https://www.advancedrenamer.com",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://www.advancedrenamer.com/down/win/advanced_renamer_setup_4_29_1.exe",
-            "hash": "7554fd5ff3a0918341600071c1ceb2541bbb1f37e665bf52a9f025977323c06d"
+            "url": "https://www.advancedrenamer.com/down/win/advanced_renamer_setup_4_30.exe",
+            "hash": "1f53cc35203990aa3bd8fdce5bb97f91b2308b5a12d0dc12f0ac105f2b61d1fa"
         }
     },
     "bin": "app\\arenc.exe",
