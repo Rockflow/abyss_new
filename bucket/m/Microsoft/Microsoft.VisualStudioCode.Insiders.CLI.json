@@ -1,5 +1,5 @@
 {
-    "version": "1.150.0-c1c08d",
+    "version": "1.151.0-8210c0",
     "description": "(Insiders 版本) vscode - 一个轻量级、功能强大，插件生态丰富的文件编辑器 | (Insiders Edition) vscode - A lightweight but powerful source code editor",
     "homepage": "https://code.visualstudio.com",
     "license": {
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://update.code.visualstudio.com/1.150.0-insider/cli-win32-x64/insider#/dl.7z",
-            "hash": "6be9e06b2fa5b94a9905e594036bb41796e4ee26a063a10f10afe7eab7c65a59"
+            "url": "https://update.code.visualstudio.com/1.151.0-insider/cli-win32-x64/insider#/dl.7z",
+            "hash": "1cfec251e2b864da1f2ce38d401bfc9d76627109ed5fd584089de3f42f28a8f4"
         },
         "arm64": {
-            "url": "https://update.code.visualstudio.com/1.150.0-insider/cli-win32-arm64/insider#/dl.7z",
-            "hash": "732c4f88e5d2f94fe26b26ddda410a80690af331b117c06ec635bf0d28e471bf"
+            "url": "https://update.code.visualstudio.com/1.151.0-insider/cli-win32-arm64/insider#/dl.7z",
+            "hash": "d61dce99e6c2fd97521ff4715402ce70304e01c957d32f003778143433dada02"
         }
     },
     "extract_to": "app",
