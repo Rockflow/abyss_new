@@ -1,5 +1,5 @@
 {
-    "version": "0.6.0",
+    "version": "0.7.0",
     "description": "克服浏览器的跨域资源共享（CORS）限制，方便从浏览器版本的 Postman 发送 API 请求 | Overcome the Cross-Origin Resource Sharing (CORS) limitations of browsers, and facilitate API request sending from your browser version of Postman",
     "homepage": "https://www.postman.com/downloads/postman-agent",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://dl-agent.pstmn.io/download/version/0.6.0/windows_64#/dl.exe",
-            "hash": "a260486bde2ab311b29e23299c783e7be7afacd231e6fae6682da8fe78110ce8"
+            "url": "https://dl-agent.pstmn.io/download/version/0.7.0/windows_64#/dl.exe",
+            "hash": "1dd4f61d2ac2f1829f145fbd64dd3d03905fc231c8074340261209564d2a8275"
         }
     },
     "location": "$env:LocalAppData\\Postman-Agent",
