@@ -1,5 +1,5 @@
 {
-    "version": "12.40.3",
+    "version": "12.40.4",
     "description": "API 开发协作平台 | The Collaboration Platform for API Development",
     "homepage": "https://www.postman.com",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://dl.pstmn.io/download/version/12.40.3/windows_64#/dl.exe",
-            "hash": "cb7dd2ed4a771d5b32ff8511d46bdafbcbdb2c71043397e99da613e1bdf76c5d"
+            "url": "https://dl.pstmn.io/download/version/12.40.4/windows_64#/dl.exe",
+            "hash": "2ff51d1fc0ccef342c58ade9afe13c519878815eec8abaac3b727b419aca05f0"
         }
     },
     "location": "$env:LocalAppData\\Postman",
