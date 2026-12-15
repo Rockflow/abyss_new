@@ -1,5 +1,5 @@
 {
-    "version": "2.0.0.23",
+    "version": "3.0.0.5",
     "description": "奥创极速网页版的扩展功能 - 鼠标 | ASUS Gear Link Companion - Mouse",
     "homepage": "https://gearlink.asus.com",
     "license": {
@@ -11,12 +11,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gearlink.asus.com/local-services/01/windows/Gear%20Link_MS%20Companion_2.0.0.23.zip",
-            "hash": "6751f904b2ea7c00af137628b96550cbed4f3603f53faa2053e28581e798a17b"
+            "url": "https://gearlink.asus.com/local-services/01/windows/Gear%20Link_MS%20Companion_3.0.0.5.zip",
+            "hash": "32ee8aec53b4e7efdf530a4740549cf0d0146edbc83cf86741a943b8356de31e"
         }
     },
     "location": "${env:ProgramFiles(x86)}\\ASUS\\Gear Link\\MS",
-    "extract_dir": "Gear Link_MS Companion_2.0.0.23",
+    "extract_dir": "Gear Link_MS Companion_3.0.0.5",
     "extract_to": "app",
     "link": "$env:LocalAppData\\ASUS\\Gear Link\\MS",
     "admin": true,
