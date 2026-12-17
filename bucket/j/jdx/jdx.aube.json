@@ -1,5 +1,5 @@
 {
-    "version": "2.11.3",
+    "version": "2.12.1",
     "description": "一款快速的 Node.js 包管理器 | A fast Node.js package manager",
     "homepage": "https://aube.jdx.dev",
     "license": {
@@ -7,12 +7,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/jdx/aube/releases/download/v2.11.3/aube-v2.11.3-x86_64-pc-windows-msvc.zip",
-            "hash": "f909ddf22c0a182122b8c12a85d85cede9afebb45b47e1763db26f68e42fdf59"
+            "url": "https://github.com/jdx/aube/releases/download/v2.12.1/aube-v2.12.1-x86_64-pc-windows-msvc.zip",
+            "hash": "f7b85f1e9b8b35061874f2835b97a918b10389f38303fad546141996f9a20534"
         },
         "arm64": {
-            "url": "https://github.com/jdx/aube/releases/download/v2.11.3/aube-v2.11.3-aarch64-pc-windows-msvc.zip",
-            "hash": "0dc28803b5f51d61a61f4fca8973c1d2150226b1092964302e54711a3a4cdd79"
+            "url": "https://github.com/jdx/aube/releases/download/v2.12.1/aube-v2.12.1-aarch64-pc-windows-msvc.zip",
+            "hash": "0b1e62f027f09ad4cdcae4a29f13a2973f6c88161f10a07571aa86881e2c5845"
         }
     },
     "extract_to": "app",
