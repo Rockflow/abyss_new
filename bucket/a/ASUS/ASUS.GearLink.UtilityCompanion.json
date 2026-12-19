@@ -1,5 +1,5 @@
 {
-    "version": "2.0.0.9",
+    "version": "3.0.0.3",
     "description": "奥创极速网页版的扩展功能 - 增益工具 | ASUS Gear Link Companion - Utility",
     "homepage": "https://gearlink.asus.com",
     "license": {
@@ -13,12 +13,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gearlink.asus.com/local-services/00/windows/Gear%20Link_Utility%20Companion_2.0.0.9.zip",
-            "hash": "9f671a3737bf4efbe3d68c158fe3e0cef87eab665eccafffd9d820e5645326fd"
+            "url": "https://gearlink.asus.com/local-services/00/windows/Gear%20Link_Utility%20Companion_3.0.0.3.zip",
+            "hash": "f72a6efadfa180cbc515146456ffd331bf57ec823cb40460c18a6dd271386c58"
         }
     },
     "location": "${env:ProgramFiles(x86)}\\ASUS\\Gear Link\\GearLink_UtilityCompanion",
-    "extract_dir": "Gear Link_Utility Companion_2.0.0.9",
+    "extract_dir": "Gear Link_Utility Companion_3.0.0.3",
     "extract_to": "app",
     "link": "$env:LocalAppData\\ASUS\\Gear Link\\GearLink_UtilityCompanion",
     "admin": true,
