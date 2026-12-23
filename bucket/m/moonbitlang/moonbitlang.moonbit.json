@@ -1,5 +1,5 @@
 {
-    "version": "0.1.20261207-1.0.0-0.1.20261207",
+    "version": "0.1.20261218-1.0.0-0.1.20261218",
     "description": "MoonBit 是一种类似 Rust 的语言（支持垃圾回收），也是一个为 WebAssembly 体验优化的工具链 | MoonBit is a Rust-like language (with GC support) and toolchain optimized for WebAssembly experience",
     "homepage": "https://www.moonbitlang.com",
     "license": {
@@ -12,8 +12,8 @@
                 "https://cli.moonbitlang.cn/cores/core-latest.zip"
             ],
             "hash": [
-                "013bff21cc02fe9e88136a7fdc0411bdbe5955e40f6a0cb093643fd3d3d849ae",
-                "bec6d79ccd6a3c70992c0de346d52f9eb85f068e7ffacc0de62db36bd28fcecf"
+                "185e2d51d0e8f64fbd08b78927f5f3ef10c88b7207adcb3771ecd3222edae1b2",
+                "c296c4cc51ad9f683c655687c7675af5aee628d781f499fe08b64330d9dc01ff"
             ]
         }
     },
