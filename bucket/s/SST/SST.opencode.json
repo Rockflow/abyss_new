@@ -1,5 +1,5 @@
 {
-    "version": "2.6.6",
+    "version": "2.6.7",
     "description": "专为终端打造的 AI 编程助手 | The AI coding agent built for the terminal",
     "homepage": "https://opencode.ai",
     "license": {
@@ -7,12 +7,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://registry.npmjs.org/@opencode/cli-windows-x64/-/cli-windows-x64-2.6.6.tgz",
-            "hash": "4197093059d2dc0201da380a6f62b5485b67d2add8a6bfec0d0ca5543a63d16c"
+            "url": "https://registry.npmjs.org/@opencode/cli-windows-x64/-/cli-windows-x64-2.6.7.tgz",
+            "hash": "fa41f9ba7a8499cf438d10b076385dc5bbfb844d85cc0f32c9332f2af3a8616e"
         },
         "arm64": {
-            "url": "https://registry.npmjs.org/@opencode/cli-windows-arm64/-/cli-windows-arm64-2.6.6.tgz",
-            "hash": "9affc626f7ae37d063598d9de59b93c6ff162f1c34cbc6fbad910e8485493d41"
+            "url": "https://registry.npmjs.org/@opencode/cli-windows-arm64/-/cli-windows-arm64-2.6.7.tgz",
+            "hash": "38d4146b3ac3e123cccf62ad43a3b7509c752881688bf54777e5295bf60de061"
         }
     },
     "extract_dir": "package\\bin",
