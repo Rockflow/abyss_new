@@ -1,5 +1,5 @@
 {
-    "version": "26.12.100-07c3528",
+    "version": "26.12.200-4447d67",
     "description": "华为云码道 CodeArts 代码智能体 | Huawei Cloud CodeArts Code Agent",
     "homepage": "https://codearts.huaweicloud.com/download.html",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://codearts-agent-obs-cdn.huaweicloud.com/codearts/ai/latest/codearts-agent-x64-26.12.100-07c3528.exe",
-            "hash": "cd836ea044dc7d54a23f4df191b7f192f7ab00cf6c79b10551aaa895d633ff83"
+            "url": "https://codearts-agent-obs-cdn.huaweicloud.com/codearts/ai/latest/codearts-agent-x64-26.12.200-4447d67.exe",
+            "hash": "631695cd8ec6146346a9e4e61ca8d6ad6b971fc88b328ce5d2ef97d9e0cde687"
         }
     },
     "env_add_path": "app\\bin",
