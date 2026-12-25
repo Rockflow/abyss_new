@@ -1,5 +1,5 @@
 {
-    "version": "11.2",
+    "version": "11.3",
     "description": "创建数字贴纸和提醒事项 | Creates digital stickers and reminders",
     "homepage": "https://vovsoft.com/software/vov-sticky-notes",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://files.vovsoft.com/vov-sticky-notes-portable.zip?v=11.2",
-            "hash": "fd2c1ee91b69e9c875a76d959baa9f5b1af9e707cdd44ae3ce37ee31c4a589b2"
+            "url": "https://files.vovsoft.com/vov-sticky-notes-portable.zip?v=11.3",
+            "hash": "684d751d605a526dcf37ca096c1a31b96054adcf066c26a26355692ef404bb03"
         }
     },
     "extract_to": "app",
