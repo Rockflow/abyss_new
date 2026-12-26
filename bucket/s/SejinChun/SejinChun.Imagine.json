@@ -1,5 +1,5 @@
 {
-    "version": "2.8.3",
+    "version": "2.8.4",
     "description": "一款适用于 Windows 系统的免费、轻量级图像和动画查看器 | A free, lightweight image and animation viewer for Windows",
     "homepage": "https://www.nyam.pe.kr/dev/imagine",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://raw.githubusercontent.com/nyam1003/imagine/main/x64/Imagine_2.8.3_x64_Unicode_Full.zip",
-            "hash": "f5a44b8ecb6556d0f32a59c41b990435bb9114b13afad8b1f077f674fe41c242",
+            "url": "https://raw.githubusercontent.com/nyam1003/imagine/main/x64/Imagine_2.8.4_x64_Unicode_Full.zip",
+            "hash": "bd4248b282e5210c0e65ef240fcb9e3f8f9d448423bbc98b90d7479e92049787",
             "bin": [
                 "app\\Imagine64.exe",
                 [
@@ -25,8 +25,8 @@
             ]
         },
         "arm64": {
-            "url": "https://raw.githubusercontent.com/nyam1003/imagine/main/arm64/Imagine_2.8.3_arm64_Unicode_Full.zip",
-            "hash": "d30dacaf42102a02f62230577974949efd1cea6f7415d6e7cb8e373dac23f6b2",
+            "url": "https://raw.githubusercontent.com/nyam1003/imagine/main/arm64/Imagine_2.8.4_arm64_Unicode_Full.zip",
+            "hash": "3728979170d430687c09da0561d6a4c9782448302df52eb587c6b293a26e9e99",
             "bin": [
                 "app\\ImagineA64.exe",
                 [
