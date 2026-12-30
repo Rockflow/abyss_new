@@ -1,5 +1,5 @@
 {
-    "version": "20261025",
+    "version": "20261229",
     "description": "Rime 小狼毫词库: 萌娘百科词库 (带声调) | Rime Weasel Dictionary: Moetype (tone)",
     "homepage": "https://github.com/suiginko/moetype",
     "license": {
@@ -11,8 +11,8 @@
         "rime": "abyss/Rime.Weasel",
         "model": "abyss/amzxyz.rime_wanxiang.model"
     },
-    "url": "https://github.com/suiginko/moetype/releases/download/20261025/moe.dict.yaml",
-    "hash": "f0c8e6a6d61def8240cd02d1fdc8706f735265e983478a2ab9d1f3668973389a",
+    "url": "https://github.com/suiginko/moetype/releases/download/20261229/moe.dict.yaml",
+    "hash": "7d93ff25d5b2e6536cdbaf61e50f4443fcedd841797e1f005efce5a95001761c",
     "conflicts": [
         "suiginko.moetype.flypy",
         "suiginko.moetype.moqi",
