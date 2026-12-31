@@ -1,5 +1,5 @@
 {
-    "version": "0.118.1-nightly.8",
+    "version": "0.118.1-nightly.10",
     "description": "一种用 Rust 编写的新型 shell | A new type of shell written in Rust",
     "homepage": "https://www.nushell.sh",
     "license": {
@@ -7,12 +7,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/nushell/nightly/releases/download/0.118.1-nightly.8%2B4c7459c/nu-0.118.1-nightly.8-x86_64-pc-windows-msvc.zip",
-            "hash": "e2ba5b8dbef1e503c68a100ac1f2b76d122bc382048127261665fad35b003703"
+            "url": "https://github.com/nushell/nightly/releases/download/0.118.1-nightly.10%2B95959ae/nu-0.118.1-nightly.10-x86_64-pc-windows-msvc.zip",
+            "hash": "12e34c63801d934f178e6f599d79ecc56a1e0da7607ab7aed782d13c4824b43f"
         },
         "arm64": {
-            "url": "https://github.com/nushell/nightly/releases/download/0.118.1-nightly.8%2B4c7459c/nu-0.118.1-nightly.8-aarch64-pc-windows-msvc.zip",
-            "hash": "f9d0bf4ec768efe2a6037de902fb728419157ac183805317dd1db84e2e7ccd46"
+            "url": "https://github.com/nushell/nightly/releases/download/0.118.1-nightly.10%2B95959ae/nu-0.118.1-nightly.10-aarch64-pc-windows-msvc.zip",
+            "hash": "9c6e8b5ec1c2ea822a09dc0d8d092d1b4a0f00cbee4334a08c2a5b6491530262"
         }
     },
     "conflicts": [
