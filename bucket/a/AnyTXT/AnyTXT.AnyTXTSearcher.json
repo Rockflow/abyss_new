@@ -1,5 +1,5 @@
 {
-    "version": "1.3.3822",
+    "version": "1.3.3858",
     "description": "一款拥有强大全文搜索引擎的桌面搜索工具 | A Desktop Search Tool with A Powerful Full-Text Search Engine",
     "homepage": "https://anytxt.net",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://sourceforge.net/projects/anytxt/files/Anytxt_1.3.3822_Windows_X86_64.exe/download#/dl.exe",
-            "hash": "aa4ceacc12dd9e074f06f53812113be1b2474fbb31d8d01ddc98befb6e8b0654"
+            "url": "https://sourceforge.net/projects/anytxt/files/Anytxt_1.3.3858_Windows_X86_64.exe/download#/dl.exe",
+            "hash": "afd848019590ab7b9306307d9633dfdf7e73526d87adf48a4e8f43e962f1264e"
         }
     },
     "conflicts": [
